@@ -8,7 +8,7 @@
 
 Do I have to switch to twain?
 
-* [Twain Data Source Manager](https://sourceforge.net/projects/twain-dsm/)
+* [Twain Data Source Manager](https://github.com/twain/twain-dsm)
 * [Twain Csharp](https://github.com/twain/twain-cs) - cross platform (works on Mac and Linux!)
 * [Commercial: Dynamic .NET Twain](http://www.dynamsoft.com/Products/.Net-TWAIN-Scanner.aspx)
 
