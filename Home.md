@@ -9,6 +9,7 @@ Do I have to switch to twain?
 ### TWAIN 
 
 * [Twain 2.4 specification](http://www.twain.org/specification/)
+  * Page 4-21 explains "Execute the Transfer Using Buffers"
 
 * [Twain dotnet](https://github.com/tmyroadctfig/twaindotnet) 
   * seems promising, at least it works and doesn't require C++ DSM DLL
