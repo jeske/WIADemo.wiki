@@ -8,10 +8,13 @@ Do I have to switch to twain?
 
 ### TWAIN 
 
-* [NTwain](https://www.nuget.org/packages/NTwain/) looks promising
-* [Twain dotnet](https://github.com/tmyroadctfig/twaindotnet)
+
+* [Twain dotnet](https://github.com/tmyroadctfig/twaindotnet) 
+  * seems promising, at least it works and doesn't require C++ DSM DLL
 
 * [Commercial: Dynamic .NET Twain](http://www.dynamsoft.com/Products/.Net-TWAIN-Scanner.aspx)
+
+* [NTwain](https://www.nuget.org/packages/NTwain/) seems to also require DSM
 
 * These two libraries work together, but they are huge, and semi broken:
   * [Twain Data Source Manager](https://github.com/twain/twain-dsm)
